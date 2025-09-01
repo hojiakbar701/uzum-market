@@ -1,0 +1,276 @@
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.Navbar {
+    width: 100%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.buyurtmalar {
+    width: 94.8%;
+    height: 30px;
+    background-color: #d8dae0;   
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 0 40px 0 40px;
+    cursor: pointer;
+}
+
+.one {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.h1 {
+    font-size: 20px;
+    font-weight: 100;
+    display: flex;
+    gap: 5px;
+}
+
+.h1 .span {
+    font-size: 19px;
+    font-weight: 300;
+    color: black;
+    border-bottom: 3px solid black;
+}
+
+.p_one {
+    font-weight: 400;
+    padding-left: 25px;
+}
+
+.two {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.h2_one {
+    font-size: 18px;
+    font-weight: normal;
+    color: grey;
+}
+
+.ozb {
+    object-fit: contain;
+}
+
+.katalog {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.katalogs {
+    width: 100%;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.katalogs img {
+    width: 200px;
+    height: 35px;
+    object-fit: cover;
+}
+
+.imgs {
+    width: 130px;
+    height: 50px;
+    border-radius: 5px;
+    background-color: #b4b4f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imgs img {
+    width: 38px;
+    height: 30px;
+    object-fit: cover;
+}
+
+.imgs h1 {
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: normal;
+    color: blue;
+}
+
+.input {
+    width: 600px;
+    display: flex;
+    margin-top: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.input input {
+    width: 100%;
+    height: 25px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-family: sans-serif;
+    padding-left: 10px;
+}
+
+.ci {
+    background: rgb(187, 179, 179);
+    border-radius: 10px;
+    font-size: 20px;
+    width: 60px;
+    height: 30px;
+    /* display: none; */
+    position: absolute;
+    margin-left: 520px;
+    /* margin-top: 1px; */
+    padding: 10px;
+}
+
+.ci:hover{
+    background-color: #b4b4f9;
+}
+.kirish {
+    width: 440px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.three,
+.thre {
+    width: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.three {
+    width: 100px;
+}
+
+.thre {
+    width: 140px;
+    font-weight: normal;
+    font-weight: 100;
+}
+
+.Mudattlitolov {
+    width: 97%;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.ps {
+    width: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: grey;
+    font-size: 15px;
+    font-family: sans-serif;
+}
+
+.margin {
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: grey;
+    margin-left: 50px;
+}
+
+.margin h3 {
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.unions {
+    margin-left: -20px;
+    color: black;
+}
+
+.h4 {
+    color: black;
+}
+
+@media (max-width: 1200px) and (max-width: 1400px) {
+    .buyurtmalar {
+        padding: 0 20px;
+    }
+
+    .katalogs img {
+        width: 150px;
+        height: 45px;
+    }
+
+    .input input {
+        font-size: 20px;
+        padding-left: 15px;
+    }
+
+    .ci:hover {
+        display: none;
+    }
+
+    .three {
+        width: 150px;
+    }
+    .thre {
+        width: 160px;
+        font-weight: 300;
+    }
+
+    .ps {
+        font-size: 17px;
+    }
+
+    .margin h3 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 97NP2px) {
+body {
+    background-color: red;
+}
+}
+.scroll{
+    cursor: pointer;
+
+}
+.scroll:hover{
+    color: black;
+    transition: 0.5s;
+    background-color: rgb(212, 212, 212);
+    border-radius: 10px;
+    width: 150px;
+    height: 15px;
+    padding: 10px;
+}
+
+

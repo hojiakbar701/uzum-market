@@ -1,0 +1,31 @@
+body {
+    background-color: white;
+}
+
+
+.Swipper {
+    width: 95%;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 40px;
+    margin-top: 30px;
+    border-radius: 20px;
+    display: flex;
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+
+}
+
+.Swipper img {
+    width: 100%;
+    display: flex;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
